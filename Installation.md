@@ -17,5 +17,6 @@ Note :
 
 For macOS, if the plot figure does not show but the code runs without error, then it might be the case that Python is not installed as a framework. With Anaconda, you would need to install python.app and then use pythonw to run all scripts.
 
-> $ conda install python.app 
-> $ pythonw filename.py
+`conda install python.app `
+
+` pythonw filename.py `
