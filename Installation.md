@@ -1,0 +1,17 @@
+## Pre-requisites and dependencies:
+
+The BioSIMI-Python uses bioscrape to simulate biological circuits and reactions. So, all dependencies and prereqs for bioscrape need to be available for BioSIMI-Python. Please refer to the bioscrape wiki to install it along with all the dependencies. In short, 64-bit version of Python 3, a C++ compiler and bioscrape should be installed.
+
+SBML and Python-libsbml : The BioSIMI-Python uses SBML models using the Python API. If you followed all the steps in Step 1 (bioscrape installation), then libsbml should already be installed on your machine. If not, visit this link to install python-libsbml according to the operating system. BioSIMI-Python uses Python 3 and SBML Level 3 Version 1 or above (however, older SBML version models can also be simulated). To install, for example, for Windows 64 bit, the following file needs to be downloaded and installed if python-libsbml is not installed on your machine, 
+libSBML-5.16.0-win-py3.6-amd64.exe, the name is self-explainatory 
+
+Installation:
+
+Clone the Github repository for BioSIMI-Python. 
+Make sure that your environment PATH variables for Python and libsbml are setup properly to ensure that there are no errors in running Python or libsbml. 
+
+Note : 
+For macOS, if the plot figure does not show but the code runs without error, then it might be the case that Python is not installed as a framework. With Anaconda, you would need to install python.app and then use pythonw to run all scripts.
+
+$ conda install python.app 
+$ pythonw filename.py
