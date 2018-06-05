@@ -10,4 +10,7 @@ The BioSIMI-Python toolbox can be used to do the modeling and simulation of vari
 
 [Citing and Feedback](https://github.com/BuildACell/txtlsim-python/wiki#citing-and-feedback)
 
+## Citing and Feedback
+If you have feedback on the software, please feel free to contact [Prof. Richard M. Murray](http://www.cds.caltech.edu/~murray/wiki/Main_Page) at Caltech. 
+
 
