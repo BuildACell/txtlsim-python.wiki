@@ -4,7 +4,7 @@ There are two main examples which demonstrate the usage -
 
 ### Creating new SBML models using simple commands
 Using simple commands available as the member functions of the [SimpleModel](https://github.com/BuildACell/txtlsim-python/blob/master/BioSIMI-Python/modules/SimpleModel.py) and [NewReaction](https://github.com/BuildACell/txtlsim-python/blob/master/BioSIMI-Python/modules/NewReaction.py) classes, we can create models getting rid of the long and tedious approach when using libsbml directly. 
-In the [tutorial_modeling.ipynb](https://github.com/BuildACell/txtlsim-python/blob/master/BioSIMI-Python/tutorial_modeling.ipynb) create a Double Phosphorylration (DP) SBML model from scratch. Run the following command from a terminal in the BioSIMI-Python directory to open a browser tab with the list of files inside the directory. 
+The [tutorial_modeling.ipynb](https://github.com/BuildACell/txtlsim-python/blob/master/BioSIMI-Python/tutorial_modeling.ipynb) creates a Double Phosphorylration (DP) SBML model from scratch. Run the following command from a terminal in the BioSIMI-Python directory to open a browser tab with the list of files inside the directory. 
 
 ```
 jupyter notebook
@@ -19,6 +19,8 @@ In this example, we will consider three models written in SBML, and already avai
 * Shared cellular resources: A list of molecules present inside a cell which all subsystems share as common resources. 
 * Combine subsystems: If desired, all species with the same name that occur across different subsystems may be allowed to be shared among subsystems. 
 * Interactions between subsystem: Modeling of species interacting with each other can be done. For example, Species A activates Species B and so on. 
+
+The [tutorial_interconnection.ipynb](https://github.com/BuildACell/txtlsim-python/blob/master/BioSIMI-Python/tutorial_interconnection.ipynb) uses SBML models of double phosphorylation and an incoherent feedforward loop to demonstrate the three interactions described above. 
 
 Run the following command from a terminal in the BioSIMI-Python directory to open a browser tab with the list of files inside the directory. 
 
