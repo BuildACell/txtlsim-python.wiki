@@ -14,7 +14,7 @@ Click on the tutorial_modeling.ipynb file to open the jupyter notebook and press
 
 ### Multiple Biomolecular Subsystems Interactions - 
 
-In this example, we will consider three models written in SBML, and already available (these models may be generated using the methods described in the previous example). There are two double phosphorylation subsystems and an incoherent feedforward loop subsystem model. We intend to have all of the three subsystems inside a synthetic cell. There are different kinds of interactions that occur which can be modeled using this toolbox. 
+In this example, we consider three models written in SBML (these models may be generated using the methods described in the previous example). There are two double phosphorylation subsystems and an incoherent feedforward loop subsystem model. We intend to have all of the three subsystems inside a synthetic cell. There are different kinds of interactions that occur which can be modeled using this toolbox. The methods in the [Subsystem](https://github.com/BuildACell/txtlsim-python/blob/master/BioSIMI-Python/modules/Subsystem.py) and [System](https://github.com/BuildACell/txtlsim-python/blob/master/BioSIMI-Python/modules/System.py) class have been used in this example.
 
 * Shared cellular resources: A list of molecules present inside a cell which all subsystems share as common resources. 
 * Combine subsystems: If desired, all species with the same name that occur across different subsystems may be allowed to be shared among subsystems. 
