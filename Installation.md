@@ -31,4 +31,4 @@ To run the testing notebook, from the main package directory, run the command
 jupyter notebook
 ```
 
-and you should have a browser window open with a file system. Click on the file tutorial_SBMLModeling.ipynb to open the notebook for the tutorial on creating new SBML models. Hit Shift+Enter to execute the cells that have code in them. The file tutorial_interconnection.ipynb similarly has a tutorial on connecting and combining multiple SBML models together. 
+and you should have a browser window open with a file system. Click on the file tutorial_modeling.ipynb to open the notebook for the tutorial on creating new SBML models. Hit Shift+Enter to execute the cells that have code in them. The file tutorial_interconnection.ipynb similarly has a tutorial on connecting and combining multiple SBML models together. 
