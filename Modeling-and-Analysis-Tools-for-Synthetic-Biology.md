@@ -1,12 +1,15 @@
-The following table contains a list of software tools that may be used for modeling, simulation, and analysis of biochemical systems commonly encountered in synthetic biology. A good review of computational tools for synthetic biology can be found in [1](https://www.sciencedirect.com/science/article/pii/S0958166909001001). However, this paper, published in 2009, does not cover the recent developments in software tools for synthetic biology. Also, there aren't any good up-to-date repositories online which maintain the list of software tools for synthetic biology. 
+The following table contains a list of software tools that may be used for modeling, simulation, and analysis of biochemical systems commonly encountered in synthetic biology. A good review of computational tools for synthetic biology can be found in [[1]](https://www.sciencedirect.com/science/article/pii/S0958166909001001). However, this paper, published in 2009, does not cover the recent developments in software tools for synthetic biology. Also, there aren't any good up-to-date repositories online which maintain the list of software tools for synthetic biology. 
 
 Key points -  
 1. The software tools developed for design of synthetic circuits and other similar helper tools which automate some tedious task are *not* a part of the software list here. This review of software tools for synthetic biology is concerned primarily with modeling. Hence, the scope here is limited to tools that perform mathematical modeling, simulations, and implement various analysis techniques using models. 
+
 2. Systems Biology Markup Language [SBML](http://sbml.org/) is the most widely used language for modeling which promotes inter-operability of models and allows reuse and development of models among different research groups all around the world. Hence, we have focused on the software tools which support SBML and the extent of their SBML support has also been documented. For a list of all software that support SBML, refer to [this link](http://sbml.org/SBML_Software_Guide/SBML_Software_Summary).
+
 3. The "Year" column has the year the particular software was first launched and the "Active" column specifies whether or not the software development is still active. 
+
 4. The list is classified into two parts - 
-..1. Modeling software
-..2. System identification and other analysis software
+   1. Modeling software
+   2. System identification and other analysis software
 
 The software that are especially developed for synthetic biology applications have been colored green, and the software that offer full SBML support have been colored cyan. 
 
