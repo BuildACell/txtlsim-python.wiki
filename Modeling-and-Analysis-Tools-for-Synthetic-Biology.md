@@ -1,20 +1,15 @@
-<style type="text/css">
-	table.tableizer-table {
-		font-size: 12px;
-		border: 1px solid #CCC; 
-		font-family: Arial, Helvetica, sans-serif;
-	} 
-	.tableizer-table td {
-		padding: 4px;
-		margin: 3px;
-		border: 1px solid #CCC;
-	}
-	.tableizer-table th {
-		background-color: #104E8B; 
-		color: #FFF;
-		font-weight: bold;
-	}
-</style>
+The following table contains a list of software tools that may be used for modeling, simulation, and analysis of biochemical systems commonly encountered in synthetic biology. A good review of computational tools for synthetic biology can be found in [1](https://www.sciencedirect.com/science/article/pii/S0958166909001001). However, this paper, published in 2009, does not cover the recent developments in software tools for synthetic biology. Also, there aren't any good up-to-date repositories online which maintain the list of software tools for synthetic biology. 
+
+Key points -  
+1. The software tools developed for design of synthetic circuits and other similar helper tools which automate some tedious task are *not* a part of the software list here. This review of software tools for synthetic biology is concerned primarily with modeling. Hence, the scope here is limited to tools that perform mathematical modeling, simulations, and implement various analysis techniques using models. 
+2. Systems Biology Markup Language [SBML](http://sbml.org/) is the most widely used language for modeling which promotes inter-operability of models and allows reuse and development of models among different research groups all around the world. Hence, we have focused on the software tools which support SBML and the extent of their SBML support has also been documented. For a list of all software that support SBML, refer to [this link](http://sbml.org/SBML_Software_Guide/SBML_Software_Summary).
+3. The "Year" column has the year the particular software was first launched and the "Active" column specifies whether or not the software development is still active. 
+4. The list is classified into two parts - 
+..1. Modeling software
+..2. System identification and other analysis software
+
+The software that are especially developed for synthetic biology applications have been colored green, and the software that offer full SBML support have been colored cyan. 
+
 <table class="tableizer-table">
 <thead><tr class="tableizer-firstrow"><th>Software Name</th><th>&nbsp;</th><th>Year</th><th>Active</th><th>SBML </th><th>&nbsp;</th><th>SBML Creating/Editing Support</th><th>&nbsp;</th><th>&nbsp;</th><th>&nbsp;</th><th>&nbsp;</th><th>&nbsp;</th><th>&nbsp;</th><th>Simulations</th><th>&nbsp;</th><th>&nbsp;</th><th>Open Source</th><th>Dependencies</th><th>API</th><th>&nbsp;</th><th>&nbsp;</th><th>Analysis Features</th><th>Publications</th><th>&nbsp;</th><th>GUI Interface</th><th>Web Application</th></tr></thead><tbody>
  <tr><td>&nbsp;</td><td>Short description</td><td>&nbsp;</td><td>&nbsp;</td><td>Import</td><td>Export</td><td>Can Create Models?</td><td>Compartments</td><td>Events</td><td>Rules</td><td>Delays</td><td>Fast</td><td>Function Definitions</td><td>ODE</td><td>SSA</td><td>PDE</td><td>&nbsp;</td><td>&nbsp;</td><td>Python</td><td>C++ </td><td>Java</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
