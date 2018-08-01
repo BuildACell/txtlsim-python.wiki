@@ -11,7 +11,7 @@ Key points -
    1. Modeling software
    2. System identification and other analysis software
 
-The software that are especially developed for synthetic biology applications have been colored green, and the software that offer full SBML support have been repeated separately at the end. 
+The software that are especially developed for synthetic biology applications, and the software that offer full SBML support have been repeated separately at the end. 
 
 ## Modeling software
 <table>
