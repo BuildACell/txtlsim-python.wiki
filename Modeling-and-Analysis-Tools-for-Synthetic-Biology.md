@@ -14,7 +14,7 @@ Key points -
 The software that are especially developed for synthetic biology applications have been colored green, and the software that offer full SBML support have been repeated separately at the end. 
 
 <table class="tableizer-table">
-<thead><tr class="tableizer-firstrow"><th>Software Name</th><th>Short description</th><th>Year</th><th>Active</th><th>SBML Import</th><th>SBML Export</th><th>&nbsp;</th><th>&nbsp;</th><th>Open Source</th><th>Dependencies</th><th>API Python</th><th>API C++ </th><th>API Java</th><th>GUI</th><th>Web App</th></tr></thead><tbody>
+<thead><tr class="tableizer-firstrow"><th>Software Name</th><th>Short description</th><th>Year</th><th>Active</th><th>SBML Import</th><th>SBML Export</th><th colspan = 2>Simulations</th><th>Open Source</th><th>Dependencies</th><th>API Python</th><th>API C++ </th><th>API Java</th><th>GUI</th><th>Web App</th></tr></thead><tbody>
  <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>ODE</td><td>SSA</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td></tr>
  <tr><td>bioscrape</td><td>Flexible model specification using text XML, Fast simulation, and bayesian parameter inference for biological circuits. Cell division modeling, delays in models and some other features. </td><td>2017</td><td>Y</td><td>Y</td><td>N</td><td>Y</td><td>Y</td><td>Y</td><td>Python</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td></tr>
  <tr><td>txtlsim</td><td>In-silico prototyping of tx-tl ciruits, modeling and simulation. Parameter identification using MCMC</td><td>2013</td><td>Y</td><td>N</td><td>Y</td><td>Y</td><td>N</td><td>Y</td><td>MATLAB</td><td>N</td><td>N</td><td>N</td><td>N</td><td>N</td></tr>
