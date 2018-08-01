@@ -3,7 +3,7 @@ The following table contains a list of software tools that may be used for model
 Key points -  
 1. The software tools developed for design of synthetic circuits and other similar helper tools which automate some tedious task are **not** a part of the software list here. This review of software tools for synthetic biology is concerned primarily with modeling. Hence, the scope here is limited to tools that perform mathematical modeling, simulations, and implement various analysis techniques using models. 
 
-2. Systems Biology Markup Language [SBML](http://sbml.org/) is the most widely used language for modeling which promotes inter-operability of models and allows reuse and development of models among different research groups all around the world. Hence, we have focused on the software tools which support SBML and the extent of their SBML support has also been documented. For a list of all software that support SBML, refer to [this link](http://sbml.org/SBML_Software_Guide/SBML_Software_Summary).
+2. Systems Biology Markup Language [SBML](http://sbml.org/) is the most widely used language for modeling of biological systems. It promotes inter-operability of models and allows reuse and development of models among different research groups all around the world. Hence, we have focused on the software tools which support SBML and the extent of their SBML support has also been documented. For a list of all software that support SBML, refer to [this link](http://sbml.org/SBML_Software_Guide/SBML_Software_Summary).
 
 3. The "Year" column has the year the particular software was first launched and the "Active" column specifies whether or not the software development is still active. 
 
