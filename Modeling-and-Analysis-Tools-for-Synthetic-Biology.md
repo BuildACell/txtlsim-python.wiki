@@ -14,6 +14,9 @@ Key points -
 The software that are especially developed for synthetic biology applications, and the software that offer full SBML support have been repeated separately at the end. 
 
 ## Modeling software
+
+**Note : You can scroll the table horizontally (using two fingers on your track-pad, if that's available)** 
+
 <table>
 <thead><tr><th rowspan = 2>Software Name</th><th rowspan = 2>Short description</th><th rowspan = 2>Year</th><th rowspan = 2>Active</th><th colspan = 2>SBML</th><th colspan = 2>Simulations</th><th>Open Source</th><th>Dependencies</th><th colspan = 3>API</th><th>GUI</th><th>Web App</th></tr></thead><tbody>
  <tr><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>&nbsp;</td><td>Import</td><td>Export</td><td>ODE</td><td>SSA</td><td>&nbsp;</td><td>&nbsp;</td><td>Python</td><td>C++</td><td>Java</td><td>&nbsp;</td><td>&nbsp;</td></tr>
