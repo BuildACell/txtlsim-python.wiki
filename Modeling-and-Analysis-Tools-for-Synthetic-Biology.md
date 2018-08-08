@@ -15,7 +15,7 @@ The software that are especially developed for synthetic biology applications, a
 
 ## Modeling software
 
-**Note : You can scroll the table horizontally (using two fingers on your track-pad, if that's available)** 
+**Note : You can scroll the table horizontally (using two fingers on your track-pad or touch to scroll horizontally, if that's available)** 
 
 <table>
 <thead><tr><th rowspan = 2, position: absolute>Software Name</th><th rowspan = 2>Short description</th><th rowspan = 2>Year</th><th rowspan = 2>Active</th><th colspan = 2>SBML</th><th colspan = 2>Simulations</th><th>Open Source</th><th>Dependencies</th><th colspan = 3>API</th><th>GUI</th><th>Web App</th></tr></thead><tbody>
