@@ -1,21 +1,3 @@
-The following table contains a list of software tools that may be used for modeling, simulation, and analysis of biochemical systems commonly encountered in synthetic biology. A good review of computational tools for synthetic biology can be found in [[1]](https://www.sciencedirect.com/science/article/pii/S0958166909001001). However, this paper, published in 2009, does not cover the recent developments in software tools for synthetic biology. Also, there aren't any good up-to-date repositories online which maintain the list of software tools for synthetic biology. 
-
-Key points -  
-1. The software tools developed for design of synthetic circuits and other similar helper tools which automate some tedious task are **not** a part of the software list here. This review of software tools for synthetic biology is concerned primarily with modeling. Hence, the scope here is limited to tools that perform mathematical modeling, simulations, and implement various analysis techniques using models. 
-
-2. Systems Biology Markup Language [SBML](http://sbml.org/) is the most widely used language for modeling of biological systems. It promotes inter-operability of models and allows reuse and development of models among different research groups all around the world. Hence, we have focused on the software tools which support SBML and the extent of their SBML support has also been documented. For a list of all software that support SBML, refer to [this link](http://sbml.org/SBML_Software_Guide/SBML_Software_Summary).
-
-3. The "Year" column has the year the particular software was first launched and the "Active" column specifies whether or not the software development is still active. 
-
-4. The list is classified into two parts - 
-   1. Modeling software
-   2. System identification and other analysis software
-
-The software that are especially developed for synthetic biology applications, and the software that offer full SBML support have been repeated separately at the end. 
-
-## Modeling software
-
-**Note : You can scroll the table horizontally (using two fingers on your track-pad or touch to scroll horizontally, if that's available)** 
 <html>
 <head>
     <style type="text/css">
@@ -62,6 +44,30 @@ div {
     </style>
 </head>
 <body>
+<p>
+The following table contains a list of software tools that may be used for modeling, simulation, and analysis of biochemical systems commonly encountered in synthetic biology. A good review of computational tools for synthetic biology can be found in <a href = "https://www.sciencedirect.com/science/article/pii/S0958166909001001">[1]</a>. However, this paper, published in 2009, does not cover the recent developments in software tools for synthetic biology. Also, there aren't any good up-to-date repositories online which maintain the list of software tools for synthetic biology. 
+</p>
+<p>
+Key points -  
+<ol>
+<li>The software tools developed for design of synthetic circuits and other similar helper tools which automate some tedious task are <b>not</b> a part of the software list here. This review of software tools for synthetic biology is concerned primarily with modeling. Hence, the scope here is limited to tools that perform mathematical modeling, simulations, and implement various analysis techniques using models. 
+
+<li>Systems Biology Markup Language <a href="http://sbml.org/">(SBML)</a> is the most widely used language for modeling of biological systems. It promotes inter-operability of models and allows reuse and development of models among different research groups all around the world. Hence, we have focused on the software tools which support SBML and the extent of their SBML support has also been documented. For a list of all software that support SBML, refer to <a href = "http://sbml.org/SBML_Software_Guide/SBML_Software_Summary"> this link </a>.
+
+<li>The "Year" column has the year the particular software was first launched and the "Active" column specifies whether or not the software development is still active. 
+
+<li>The list is classified into two parts - 
+   <ol>
+     <li>Modeling software
+     <li>System identification and other analysis software
+   </ol>
+</ol>
+The software that are especially developed for synthetic biology applications, and the software that offer full SBML support have been repeated separately at the end. 
+
+<h2> Modeling software </h2>
+
+<b>Note : You can scroll the table horizontally (using two fingers on your track-pad or touch to scroll horizontally, if that's available)</b>
+
 <div>
 <table>
 <thead><tr><th rowspan = 2>Software Name</th><th rowspan = 2>Short description</th><th rowspan = 2>Year</th><th rowspan = 2>Active</th><th colspan = 2>SBML</th><th colspan = 2>Simulations</th><th>Open Source</th><th>Dependencies</th><th colspan = 3>API</th><th>GUI</th><th>Web App</th></tr></thead><tbody>
@@ -89,40 +95,42 @@ div {
  <tr><td><a href = "https://github.com/libsbmlsim/libsbmlsim">LibSBMLSim</a></td><td>Simulation of SBML ODEs with a command line interface and several APIs.</td><td>2013</td><td>Y</td><td>Y</td><td>Y</td><td>Y</td><td>Y</td><td>Y</td><td>N</td><td>Y</td><td>Y</td><td>Y</td><td>N</td><td>N</td></tr>
 </tbody></table>
 </div>
-</body>
-</html>
-## Analysis Software
+
+<h2> Analysis Software </h2>
 The following tools are specifically developed for analysis tools on biochemical models. Most of the software in the table above also have their own analysis tools available along with model creation features. They will not be repeated here. So, here's a list of other software that might be helpful in analysis of synthetic biology model analysis - 
 
-### System identification tools - 
+<h3>System identification tools - </h3> 
 
-1. [txtlsim-mcmc](https://github.com/BuildACell/txtlsim) - MATLAB based bayesian interference using Monte Carlo Markov Chain for parameter identification of TX-TL ciruits. 
-2. [ABC-SysBio](http://www.theosysbio.bio.ic.ac.uk/resources/abc-sysbio/) - Python based tool for parameter inference and model selection. Works with both deterministic and stochastic models written in SBML. Combines three algorithms: ABC rejection sampler, ABC SMC for parameter inference and ABC SMC for model selection.
-3. [AMICI](http://icb-dcm.github.io/AMICI/) - Sensitivity analysis for SBML models. 
-4. [BioBayes](http://www.dcs.gla.ac.uk/BioBayes/) - Bayesian Interference for Systems Biology. Parameter inference using Metropolis-Hastings algorithm, Markov Chain Monte Carlo, and other model analysis features.
-5. [BioPARKIN](http://bioparkin.zib.de/) - Standalone software for system identification of SBML models using a variant of Gauss-Newton algorithm and parameter sensitivity analysis. Provides a GUI and supports discrete SBML events.
-6. [ByoDyn](https://sourceforge.net/p/byodyn/wiki/Home/) - Various methods for system identification available. Python based software released in 2016. Supports most features of SBML including delays, events, rules etc. 
-7. [DEDiscover](https://www.dediscover.org/) - Parameter interference of standard and delated ODE models. 
-8. [GNU MCSim](https://www.gnu.org/software/mcsim/) - Bayesian interference using MCMC, or design your own statistical model. Features to optimize experimental design. Latest version released in May, 2018. 
+1. <a href = "https://github.com/BuildACell/txtlsim">txtlsim-mcmc</a> - MATLAB based bayesian interference using Monte Carlo Markov Chain for parameter identification of TX-TL ciruits. 
+2. <a href = "http://www.theosysbio.bio.ic.ac.uk/resources/abc-sysbio">ABC-SysBio</a> - Python based tool for parameter inference and model selection. Works with both deterministic and stochastic models written in SBML. Combines three algorithms: ABC rejection sampler, ABC SMC for parameter inference and ABC SMC for model selection.
+3. <a href = "http://icb-dcm.github.io/AMICI/">AMICI</a> - Sensitivity analysis for SBML models. 
+4. a href = "http://www.dcs.gla.ac.uk/BioBayes/">BioBayes</a> - Bayesian Interference for Systems Biology. Parameter inference using Metropolis-Hastings algorithm, Markov Chain Monte Carlo, and other model analysis features.
+5. <a href = "http://bioparkin.zib.de/">BioPARKIN</a> - Standalone software for system identification of SBML models using a variant of Gauss-Newton algorithm and parameter sensitivity analysis. Provides a GUI and supports discrete SBML events.
+6. <a href = "https://sourceforge.net/p/byodyn/wiki/Home/">ByoDyn</a> - Various methods for system identification available. Python based software released in 2016. Supports most features of SBML including delays, events, rules etc. 
+7. <a href = "https://www.dediscover.org/">DEDiscover</a> - Parameter interference of standard and delated ODE models. 
+8. <a href = "https://www.gnu.org/software/mcsim/">GNU MCSim </a> - Bayesian interference using MCMC, or design your own statistical model. Features to optimize experimental design. Latest version released in May, 2018. 
 
-### Other analysis software - 
+<h3> Other analysis software </h3>
 
-1. [SensA](https://omictools.com/sensa-tool) - Web based tool for sensitivity analysis, metabolic control analysis, and different visualization features available for models. 
-2. [DBSolve](https://bmcsystbiol.biomedcentral.com/track/pdf/10.1186/1752-0509-4-109?site=bmcsystbiol.biomedcentral.com) - Automated local sensitivity analysis, idenitifiability analysis, and various visualization tools for kinetic models. 
-3. [GenoCAD](https://genocad.com/) - Design synthetic DNA molecules and simulate constructs. A web app.
-4. [SBW](http://sbw.sourceforge.net/) - Systems Biology Workbench. Connecting different software tools so that functionality can be reused while developing other tools. 
+1. <a href = "https://omictools.com/sensa-tool">SensA</a> - Web based tool for sensitivity analysis, metabolic control analysis, and different visualization features available for models. 
+2. <a href = "https://bmcsystbiol.biomedcentral.com/track/pdf/10.1186/1752-0509-4-109?site=bmcsystbiol.biomedcentral.com">DBSolve</a> - Automated local sensitivity analysis, idenitifiability analysis, and various visualization tools for kinetic models. 
+3. <a href = "https://genocad.com/">GenoCAD</a> - Design synthetic DNA molecules and simulate constructs. A web app.
+4. <a href = "http://sbw.sourceforge.net/">SBW</a> - Systems Biology Workbench. Connecting different software tools so that functionality can be reused while developing other tools. 
 
-## Software especially designed for Synthetic Biology
+<h2> Software especially designed for Synthetic Biology </h2>
 Some software that might be particularly helpful in modeling, simulation and analysis of synthetic biology circuits are mentioned below. Refer to the table/list above for description and features or visit their respective links. 
-1. [txtlsim](https://github.com/BuildACell/txtlsim)
-2. [bioscrape](https://github.com/ananswam/bioscrape)
-3. [COPASI](http://copasi.org/)
-4. [Genetic Network Analyzer](https://team.inria.fr/ibis/genetic-network-analyzer-gna/)
-5. [iBioSim](http://www.async.ece.utah.edu/tools/BioSim/docs/iBioSim_SynBio_Tutorial.html)
-6. [TinkerCell](http://www.tinkercell.com/)
-7. [GNU-MCsim](https://www.gnu.org/software/mcsim/)
-8. [SynBioSS](http://synbioss.sourceforge.net/)
-9. [BioUML](http://wiki.biouml.org/index.php/Landing)
+1. <a href = "https://github.com/BuildACell/txtlsim">txtlsim</a>
+2. <a href = "https://github.com/ananswam/bioscrape">bioscrape</a>
+3. <a href = "http://copasi.org/">COPASI</a>
+4. <a href= "https://team.inria.fr/ibis/genetic-network-analyzer-gna/">Genetic Network Analyzer</a>
+5. <a href= "http://www.async.ece.utah.edu/tools/BioSim/docs/iBioSim_SynBio_Tutorial.html">iBioSim</a>
+6. <a href = "http://www.tinkercell.com/">TinkerCell</a>
+7. <a href = "https://www.gnu.org/software/mcsim/">GNU-MCsim</a>
+8. <a href = "http://synbioss.sourceforge.net/">SynBioSS</a>
+9. <a href = "http://wiki.biouml.org/index.php/Landing">BioUML</a>
 
-## Software with full SBML support
-Refer to the [SBML Test Suite Database](http://sbml.org/Facilities/Database/) for details on the extent to which SBML support is provided by different software. Simulators which pass most tests can be found at [this link](http://sbml.org/Facilities/Database/Simulator). The latest versions of COPASI, BioUML, iBioSim, LibSBMLSim, and RoadRunner pass most tests (as on August 2018). BioUML passes all tests. 
+<h2> Software with full SBML support </h2>
+Refer to the <a href ="http://sbml.org/Facilities/Database/">SBML Test Suite Database</a> for details on the extent to which SBML support is provided by different software. Simulators which pass most tests can be found at <a href = "http://sbml.org/Facilities/Database/Simulator">this link</a>. The latest versions of COPASI, BioUML, iBioSim, LibSBMLSim, and RoadRunner pass most tests (as on August 2018). BioUML passes all tests. 
+
+</body>
+</html>
