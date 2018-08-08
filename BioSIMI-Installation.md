@@ -24,7 +24,7 @@ pythonw filename.py
 
 ## Testing and Examples 
 
-Visit the [Usage](https://github.com/BuildACell/txtlsim-python/wiki/Usage/) page on this wiki to test the code and run some examples. 
+Visit the [Usage](https://github.com/BuildACell/txtlsim-python/wiki/BioSIMI-Usage/) page on this wiki to test the code and run some examples. 
 
 To run the testing notebook, from the main package directory, run the command
 ```
