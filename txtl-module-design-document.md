@@ -40,23 +40,31 @@ The following example illustrates the usage of the toolbox:
 # Class structure
 The `txtl` module uses `libsbml` classes to represent the core objects in a model.  This enables the use of any `libsbml` compatible library for further operations.  There are two new classes that are defined within the `txtl` module:
 * `tube` - the `tube` class is used to hold the contents of a tube.  It is an SBML container, but with some additional functions that allow you to manipulate tubes
-* `DNA` - the `DNA` class is used to represent a strand of DNA.  It is an SMBL species, but with some additional functions that allow assembly of pieces of DNA and representation as a linear strand of DNA or a plasmid.
+* `DNA` - the `DNA` class (and its subclasses) is used to represent a strand of DNA.  It is an SMBL species, but with some additional functions that allow assembly of pieces of DNA and representation as a linear strand of DNA or a plasmid.
 
 ## Tube class
 ### Data attributes
 ### Methods
 
-## DNA class
-### Data attributes
-### Methods
-### Subclasses
-#### DNA.promoter
-#### DNA.UTR
-#### DNA.CDS
-#### DNA.terminator
+## DNA classes
+### DNA_promoter - promoter sequence.
+### DNA_UTR - untranslated region (includes ribosome binding site)
+### DNA_CDS - coding sequence
+### DNA_terminator - terminator sequence
+### DNA_segment - DNA segment consisting of promoter-UTR-CDS-terminator
+### DNA_construct - list of one or more DNA segments (plasmid or linear)
 
 # Library structure
 The following files and subdirectories are used to organize the code:
-    txtl/
+
+    txtl/ - TX-TL modeling module
+        assembly.py - functions to assemble DNA
+        dna.py - DNA classes
+        tube.py - tube class
         models/
-    biosimi/
+            prom_<name>.py - promoter model
+            utr_<name>.py - untranslated region model
+            cds_<name>.py - coding sequence model
+    biosimi/ - BioSIMI module
+    sbmlutil/ - helper functions for interacting with libsbml
+
