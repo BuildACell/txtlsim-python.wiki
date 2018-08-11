@@ -43,8 +43,20 @@ The `txtl` module uses `libsbml` classes to represent the core objects in a mode
 * `DNA` - the `DNA` class is used to represent a strand of DNA.  It is an SMBL species, but with some additional functions that allow assembly of pieces of DNA and representation as a linear strand of DNA or a plasmid.
 
 ## Tube class
+### Data attributes
+### Methods
 
 ## DNA class
+### Data attributes
+### Methods
+### Subclasses
+#### DNA.promoter
+#### DNA.UTR
+#### DNA.CDS
+#### DNA.terminator
 
 # Library structure
 The following files and subdirectories are used to organize the code:
+    txtl/
+        models/
+    biosimi/
