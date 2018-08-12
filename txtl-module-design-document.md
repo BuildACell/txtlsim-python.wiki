@@ -80,7 +80,7 @@ The DNA class is used to represent a DNA sequence that will be transcribed and (
 * 3UTR - optional 3\' untranslated region
 * terminator - optional transcriptional terminator
 * type - 'linear' or 'plasmid' (controls degradation)
-* <rates> - component specific reaction rates
+* \<rates\> - component specific reaction rates
 
 If only one of the elements of the DNA components is given and the other elements are all `None`, then this corresponds to a DNA component that can be assembled into a fully functional DNA segment.
 
@@ -99,7 +99,7 @@ The Species class is used to represent a molecular species that is added directl
 
 ### Data attributes
 * name - string representing the name of this species
-* <rates> - species specific reaction rates
+* \<rates\> - species specific reaction rates
 
 ### Methods
 * updateSpecies() - update (or generate) all of the species create by this DNA sequence
