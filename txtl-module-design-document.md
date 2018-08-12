@@ -14,32 +14,32 @@ Key features:
 # Example
 The following example illustrates the usage of the toolbox:
 
-    % Set up the standard TXTL tubes
+    # Set up the standard TXTL tubes
     tube1 = txtl.extract('E30VNPRL')
     tube2 = txtl.buffer('E30VNPRL')
 
-    % Now set up a tube that will contain our DNA
+    # Now set up a tube that will contain our DNA
     tube3 = txtl.newtube('gene_expression')
 
-    % Define a DNA strand using strings
+    # Define a DNA strand using strings
     gene1 = txtl.assemble_dna('ptet(50)', 'utr1(20)', 'tetR(1200)')
     txtl.add_dna(tube3, gene1, 1, 'plasmid')
 
-    % Assemble a DNA strand using objects
+    # Assemble a DNA strand using objects
     from txtl.models import ptet bcd1 degfp lva
     gene2 = txtl.assemble_dna(ptet, bcd1, degfp, tag=lva)
     txtl.add_dna(tube3, gene2, 1, 'plasmid')
 
-    % Mix the contents of the individual tubes
+    # Mix the contents of the individual tubes
     well1 = txtl.combine_tubes([tube1, tube2, tube3])
 
-    % Run a simulation
+    # Run a simulation
     simData = txtl.runsim(well1, 8 * txtl.hours)
 
-    % plot the result
+    # plot the result
     txtl.plot(simData, well1)
 
-    % Create an SBML file containing the model
+    # Create an SBML file containing the model
     txtl.writeSBML(well1, 'autoreg.sbml')
 
 # Class structure
