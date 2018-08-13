@@ -43,13 +43,11 @@ The following example illustrates the usage of the toolbox:
     txtl.writeSBML(well1, 'autoreg.sbml')
 
 # Class structure
-The `txtl` module uses `libsbml` classes to represent the core objects in a model.  This enables the use of any `libsbml` compatible library for further operations.  There are three new classes that are defined within the `txtl` module:
+The `txtl` module uses `libsbml` classes to represent the core objects in a model.  This enables the use of any `libsbml` compatible library for further operations.  There are two primary classes that are defined within the `txtl` module:
 
 * `Tube` - the `Tube` class is used to hold the contents of a tube.  It corresponds to an SBML container, but with functions that allow you to manipulate tubes (eg, adding a species to a tube, combining tubes with other tubes)
 
-* `DNA` - the `DNA` class is used to represent a strand of DNA.  It corresponds to an SMBL species, but with some additional functions that allow assembly of pieces of DNA and representation as a linear strand of DNA or a plasmid.  The DNA class will create a set of species and reactions that correspond to transcription, translation, folding, and degradation of mRNA and proteins.
-
-* `Species` - the `Species` class is used to represent a molecular species that interacts with other species.  It corresponds to an SBML species, but has operations that allow it to define the reactions in which it participates.
+* `DNAassembly` - the `DNAassembly` class is used to represent a DNA construct that is able to express a protein.  The `DNAassembly` class creates a set of species and reactions that correspond to transcription, translation, folding, and degradation of mRNA and proteins.
 
 ## Tube class
 
@@ -64,46 +62,28 @@ The tube class is used to represent a container that holds a set of species (inc
 * _SBMLdoc - SBML document object (hidden)
 
 ### Methods
-* updateSpecies() - update (or generate) all of the species created within this tube
-* updateReactions() - update (or generate) all of the reactions created within this tube
+* update_species() - update (or generate) all of the species created within this tube
+* update_reactions() - update (or generate) all of the reactions created within this tube
 
-## DNA class
+## DNAassembly class
 
-The DNA class is used to represent a DNA sequence that will be transcribed and (optionally) translated.  It is a special object because it generates a collection of species and reactions that correspond to transcription, translation, and degradation of mRNA and proteins.
+The `DNAassembly` class is used to represent a DNA sequence that will be transcribed and (optionally) translated.  It is a special object because it generates a collection of species and reactions that correspond to transcription, translation, and degradation of mRNA and proteins.
 
 ### Data attributes
 * name - string representing the name of this piece of DNA
 * promoter - promoter sequence (used to start transcription)
-* 5UTR - 5\' untranslated region (including ribosome binding site)
-* CDS - coding sequence (start codon to stop codon); can also be a list
-* tag - optional 3\' tag (for controlling degradation)
-* 3UTR - optional 3\' untranslated region
-* terminator - optional transcriptional terminator
+* utr5 - 5\' untranslated region (including ribosome binding site)
+* cds - coding sequence (start codon to stop codon); can also be a list
+* ctag - optional C-terminus tag (for controlling degradation)
+* utr3 - optional 3\' untranslated region (including terminator)
 * type - 'linear' or 'plasmid' (controls degradation)
 * \<rates\> - component specific reaction rates
 
 If only one of the elements of the DNA components is given and the other elements are all `None`, then this corresponds to a DNA component that can be assembled into a fully functional DNA segment.
 
 ### Methods
-* updateSpecies() - update (or generate) all of the species create by this DNA sequence
-* updateReactions() - update (or generate) all of the reactions create by this DNA sequence
-* isPromoter() - determine if this is a promoter sequence
-* is5UTR() - determine if this is a 5\' UTR sequence
-* isCDS() - determine if this is a coding sequence
-* is3UTR() - determine if this is a 3\' UTR sequence
-* isTerminator() - determine if this is a terminator sequence
-
-## Species class
-
-The Species class is used to represent a molecular species that is added directly to a TX-TL reaction (eg, an inducer or a purified protein).  It is basically an SBML species, but has functions that allow it to look for other species that it interacts with and generate appropriate reactions.
-
-### Data attributes
-* name - string representing the name of this species
-* \<rates\> - species specific reaction rates
-
-### Methods
-* updateSpecies() - update (or generate) all of the species create by this DNA sequence
-* updateReactions() - update (or generate) all of the reactions create by this DNA sequence
+* update_species() - update (or generate) all of the species create by this DNA sequence
+* update_reactions() - update (or generate) all of the reactions create by this DNA sequence
 
 Developer note: when two species interact, there is some ambiguity about which species is responsible for setting up the reactions between those species.  Generally, the more specialized species should set up the reaction (e.g., LacR is responsible for setting up binding of LacR to IPTG).
 
