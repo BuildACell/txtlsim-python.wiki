@@ -41,6 +41,7 @@ The following example illustrates the usage of the toolbox:
     txtl.plot(simData, well1)
 
     # Create an SBML file containing the model
+    ## (AP) Changing .sbml to .xml, which is the correct extension for an SBML file. 
     txtl.writeSBML(well1, 'autoreg.sbml')
 
 # Class structure
