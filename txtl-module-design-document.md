@@ -34,7 +34,8 @@ The following example illustrates the usage of the toolbox:
     well1 = txtl.combine_tubes([tube1, tube2, tube3])
 
     # Run a simulation
-    simData = txtl.runsim(well1, 8 * txtl.hours)
+    ## (AP) The function simulate is defined above (not runsim)
+    simData = txtl.runsim(well1, 8 * txtl.hours) 
 
     # plot the result
     txtl.plot(simData, well1)
