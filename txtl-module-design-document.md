@@ -42,7 +42,7 @@ The following example illustrates the usage of the toolbox:
 
     # Create an SBML file containing the model
     ## (AP) Changing .sbml to .xml, which is the correct extension for an SBML file. 
-    txtl.writeSBML(well1, 'autoreg.sbml')
+    txtl.writeSBML(well1, 'autoreg.xml')
 
 # Class structure
 The `txtl` module uses `libsbml` classes to represent the core objects in a model.  This enables the use of any `libsbml` compatible library for further operations.  There are two primary classes that are defined within the `txtl` module:
