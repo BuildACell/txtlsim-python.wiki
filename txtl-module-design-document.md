@@ -34,14 +34,14 @@ The following example illustrates the usage of the toolbox:
     well1 = txtl.combine_tubes([tube1, tube2, tube3])
 
     # Run a simulation
-    ## (AP) The function simulate is defined above (not runsim)
+    ## (AP, 8/16) The function simulate is defined above (not runsim)
     simData = txtl.runsim(well1, 8 * txtl.hours) 
 
     # plot the result
     txtl.plot(simData, well1)
 
     # Create an SBML file containing the model
-    ## (AP) Changing .sbml to .xml, which is the correct extension for an SBML file. 
+    ## (AP, 8/16) Changing .sbml to .xml, which is the correct extension for an SBML file. 
     txtl.writeSBML(well1, 'autoreg.xml')
 
 # Class structure
